@@ -1,0 +1,33 @@
+/* Write your code here. */
+.normal-image {
+  height: 60px;
+  width: 60px;
+  opacity: 0.5;
+}
+
+.thumbnail-image {
+  height: 60px;
+  width: 60px;
+  opacity: 1;
+}
+
+button {
+  border: 0px;
+  margin-right: 3px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+@media (max-width: 576px) {
+  .normal-image {
+    height: 40px;
+    width: 40px;
+    opacity: 0.5;
+  }
+
+  .thumbnail-image {
+    height: 40px;
+    width: 40px;
+    opacity: 1;
+  }
+}
